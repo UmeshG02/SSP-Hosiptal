@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Departments & Specialities - SSP Hospital | Comprehensive Healthcare</title>
+  <meta name="description" content="Explore the specialized clinical departments at SSP Hospital: Cardiology, Neurology, Orthopedics, Pediatrics, Gynecology, ICU Emergency, and Pathology Diagnostics.">
+  <link rel="canonical" href="https://ssphospital.com/departments.html">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       TOP UTILITY BAR
+       ========================================== -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <div class="top-bar-item">
+          <!-- Clock SVG -->
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z"/></svg>
+          <span>Open 24/7 for Emergencies</span>
+        </div>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-bar-item">
+          <!-- Phone SVG -->
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <a href="tel:+919876543210">+91 98765 43210</a>
+        </div>
+        <div class="top-bar-item">
+          <!-- Envelope SVG -->
+          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <a href="mailto:info@ssphospital.com">info@ssphospital.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       NAVIGATION MENU
+       ========================================== -->
+  <header class="header-main" id="siteHeader">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24"><path d="M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z"/></svg>
+        </div>
+        <div class="logo-text">
+          <h1>SSP Hospital</h1>
+          <span>Multispeciality Care</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="departments.html" class="nav-link active">Departments</a>
+        <a href="doctors.html" class="nav-link">Doctors</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <a href="contact.html#booking" class="btn btn-primary btn-sm nav-btn">Book Appointment</a>
+      </nav>
+      
+      <button class="mobile-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       PAGE HEADER BACKGROUND
+       ========================================== -->
+  <section class="page-header-bg">
+    <div class="container">
+      <h1>Departments & Specialities</h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Departments</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       INTERACTIVE TAB COMPONENT
+       ========================================== -->
+  <section class="section section-bg-white">
+    <div class="container">
+      <div class="depts-tab-container">
+        
+        <!-- Tab Navigation -->
+        <aside class="dept-tab-nav" id="specialtyTabNav">
+          <button class="dept-tab-btn active" data-target="panelCardiology" id="tab-cardiology">
+            <span>Cardiology</span>
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+          </button>
+          <button class="dept-tab-btn" data-target="panelOrthopedics" id="tab-orthopedics">
+            <span>Orthopedics</span>
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+          </button>
+          <button class="dept-tab-btn" data-target="panelNeurology" id="tab-neurology">
+            <span>Neurology</span>
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+          </button>
+          <button class="dept-tab-btn" data-target="panelPediatrics" id="tab-pediatrics">
+            <span>Pediatrics</span>
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+          </button>
+          <button class="dept-tab-btn" data-target="panelGynecology" id="tab-gynecology">
+            <span>Gynecology</span>
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+          </button>
+          <button class="dept-tab-btn" data-target="panelMedicine" id="tab-general-medicine">
+            <span>General Medicine</span>
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+          </button>
+          <button class="dept-tab-btn" data-target="panelICU" id="tab-icu">
+            <span>ICU & Emergency</span>
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+          </button>
+          <button class="dept-tab-btn" data-target="panelDiagnostics" id="tab-diagnostics">
+            <span>Diagnostics</span>
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+          </button>
+        </aside>
+
+        <!-- Tab Contents -->
+        <main class="dept-tab-content" id="specialtyTabContent">
+          
+          <!-- Cardiology Panel -->
+          <div class="dept-tab-content-panel active" id="panelCardiology">
+            <div class="dept-panel-grid">
+              <div class="dept-panel-info">
+                <h2>Cardiology Department</h2>
+                <p>Our cardiology wing represents a state-of-the-art facility offering comprehensive diagnostic screening and vascular surgery options. Led by Dr. Rajesh Sharma, our clinical cardiac care focus is on early diagnosis and custom therapeutic plans.</p>
+                
+                <h3>Key Services Provided:</h3>
+                <div class="dept-panel-list">
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Electrocardiograms (ECG) & TMT (Treadmill Test)</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Color Doppler Echocardiography</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Angiography & Coronary Angioplasty (Stenting)</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Permanent Pacemaker Implantations</span>
+                  </div>
+                </div>
+                
+                <a href="contact.html?dept=Cardiology#booking" class="btn btn-primary">Book Cardiology Consultation</a>
+              </div>
+              <div class="dept-panel-media">
+                <img src="images/about_hospital.png" alt="Cardiac Diagnostic Equipment">
+              </div>
+            </div>
+          </div>
+
+          <!-- Orthopedics Panel -->
+          <div class="dept-tab-content-panel" id="panelOrthopedics">
+            <div class="dept-panel-grid">
+              <div class="dept-panel-info">
+                <h2>Orthopedic & Joint Surgery</h2>
+                <p>The Orthopedic Center specializes in correcting bone, joint, and spinal abnormalities. We offer joint replacements, minimally invasive keyhole arthroscopies, and trauma care for complex fractures.</p>
+                
+                <h3>Key Services Provided:</h3>
+                <div class="dept-panel-list">
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Total Knee & Hip Replacements</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Arthroscopy (Knee, Shoulder, and Ankle ligament repair)</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Complex Trauma & Reconstruction Surgery</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Physiotherapy & Sports Rehab</span>
+                  </div>
+                </div>
+                
+                <a href="contact.html?dept=Orthopedics#booking" class="btn btn-primary">Book Orthopedic Appointment</a>
+              </div>
+              <div class="dept-panel-media">
+                <img src="images/about_hospital.png" alt="Joint replacement diagnostics">
+              </div>
+            </div>
+          </div>
+
+          <!-- Neurology Panel -->
+          <div class="dept-tab-content-panel" id="panelNeurology">
+            <div class="dept-panel-grid">
+              <div class="dept-panel-info">
+                <h2>Neurological Services</h2>
+                <p>Neurology at SSP Hospital manages cerebral, spinal, and peripheral nerve disorders. Our stroke clinic responds rapidly with thrombolytic drugs to protect brain functions.</p>
+                
+                <h3>Key Services Provided:</h3>
+                <div class="dept-panel-list">
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Acute Stroke Management & Thrombolysis</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Epilepsy & Parkinson's Disease Therapies</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>EEG & EMG Diagnostic Profiling</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Neuropathy & Migraine Management</span>
+                  </div>
+                </div>
+                
+                <a href="contact.html?dept=Neurology#booking" class="btn btn-primary">Book Neurology Consultation</a>
+              </div>
+              <div class="dept-panel-media">
+                <img src="images/about_hospital.png" alt="Brain Scan Imaging">
+              </div>
+            </div>
+          </div>
+
+          <!-- Pediatrics Panel -->
+          <div class="dept-tab-content-panel" id="panelPediatrics">
+            <div class="dept-panel-grid">
+              <div class="dept-panel-info">
+                <h2>Pediatrics & Neonatal Care</h2>
+                <p>Designed to put children at ease, our pediatrics wing is staffed with warm, expert physicians. From vaccination schedules to specialized infant ICU beds, we look after our young patients.</p>
+                
+                <h3>Key Services Provided:</h3>
+                <div class="dept-panel-list">
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Childhood Immunizations & Growth Auditing</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Pediatric Asthma & Allergy Management</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Neonatal ICU (NICU) for Premature Babies</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Adolescent Physical Guidance</span>
+                  </div>
+                </div>
+                
+                <a href="contact.html?dept=Pediatrics#booking" class="btn btn-primary">Book Pediatric Consultation</a>
+              </div>
+              <div class="dept-panel-media">
+                <img src="images/about_hospital.png" alt="Pediatric Ward Detail">
+              </div>
+            </div>
+          </div>
+
+          <!-- Gynecology Panel -->
+          <div class="dept-tab-content-panel" id="panelGynecology">
+            <div class="dept-panel-grid">
+              <div class="dept-panel-info">
+                <h2>Gynecology & Obstetrics</h2>
+                <p>We provide a supportive, high-care clinical atmosphere for maternal healthcare. From prenatal assessments to postpartum clinical guidance and laparoscopic gynecological surgery, our doctors offer top care.</p>
+                
+                <h3>Key Services Provided:</h3>
+                <div class="dept-panel-list">
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Antenatal Care & Fetal Heart Monitoring</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Painless Labor Delivery Suite Rooms</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Laparoscopic Hysterectomy & Cystectomies</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Infertility Screenings & Guidance</span>
+                  </div>
+                </div>
+                
+                <a href="contact.html?dept=Gynecology#booking" class="btn btn-primary">Book Maternity consultation</a>
+              </div>
+              <div class="dept-panel-media">
+                <img src="images/about_hospital.png" alt="Maternity suite imaging">
+              </div>
+            </div>
+          </div>
+
+          <!-- General Medicine Panel -->
+          <div class="dept-tab-content-panel" id="panelMedicine">
+            <div class="dept-panel-grid">
+              <div class="dept-panel-info">
+                <h2>General Medicine & Diagnostics</h2>
+                <p>The General Medicine team acts as the central diagnosis engine for chronic ailments, metabolic diseases, and respiratory conditions. We specialize in coordinated eldercare pathways.</p>
+                
+                <h3>Key Services Provided:</h3>
+                <div class="dept-panel-list">
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Diabetes, Hypertension, and Thyroid Care</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Chronic Infectious Disease Management</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Gastrointestinal & Renal Therapeutics</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Routine Health Evaluations</span>
+                  </div>
+                </div>
+                
+                <a href="contact.html?dept=General%20Medicine#booking" class="btn btn-primary">Book Consultation</a>
+              </div>
+              <div class="dept-panel-media">
+                <img src="images/about_hospital.png" alt="Clinical Ward interior">
+              </div>
+            </div>
+          </div>
+
+          <!-- ICU Panel -->
+          <div class="dept-tab-content-panel" id="panelICU">
+            <div class="dept-panel-grid">
+              <div class="dept-panel-info">
+                <h2>ICU & 24/7 Critical Trauma</h2>
+                <p>Our ICU is built on a 1:1 patient-to-nurse ratio for maximum vigilance. Staffed by critical care physicians, we handle severe sepsis, organ failure, respiratory distress, and shock interventions.</p>
+                
+                <h3>Key Services Provided:</h3>
+                <div class="dept-panel-list">
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Invasive Hemodynamic Vital Monitoring</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Advanced Ventilatory Support Protocols</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Continuous Renal Replacement Therapy (CRRT)</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Cardiac Pacemaker & Defibrillator Stabilizers</span>
+                  </div>
+                </div>
+                
+                <a href="tel:+919876543210" class="btn btn-emergency">Call Emergency Center</a>
+              </div>
+              <div class="dept-panel-media">
+                <img src="images/about_hospital.png" alt="Emergency and trauma ward layout">
+              </div>
+            </div>
+          </div>
+
+          <!-- Diagnostics Panel -->
+          <div class="dept-tab-content-panel" id="panelDiagnostics">
+            <div class="dept-panel-grid">
+              <div class="dept-panel-info">
+                <h2>Diagnostics & Pathology Lab</h2>
+                <p>Accurate treatment paths start with accurate diagnostic tests. We house high-resolution diagnostic equipment and automated sample analysis systems to deliver digital reports within 4 hours.</p>
+                
+                <h3>Key Services Provided:</h3>
+                <div class="dept-panel-list">
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Digital Radiography (X-Ray) & Mammography</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>High-Resolution Ultrasonography (USG)</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Multi-Slice Spiral CT Scans</span>
+                  </div>
+                  <div class="dept-panel-list-item">
+                    <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    <span>Fully Automated Biochemistry & Pathology Lab</span>
+                  </div>
+                </div>
+                
+                <a href="contact.html?dept=Diagnostics#booking" class="btn btn-primary">Book Diagnostics Appointment</a>
+              </div>
+              <div class="dept-panel-media">
+                <img src="images/about_hospital.png" alt="Diagnostic laboratory module">
+              </div>
+            </div>
+          </div>
+
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- About -->
+        <div class="footer-about">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24"><path d="M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z"/></svg>
+            </div>
+            <div class="logo-text">
+              <h1>SSP Hospital</h1>
+            </div>
+          </a>
+          <p>SSP Multispeciality Hospital is dedicated to advanced surgical healing and clinical excellence. We focus on cutting-edge treatments with deep patient care compassion.</p>
+        </div>
+
+        <!-- Specialties -->
+        <div class="footer-links">
+          <h3>Medical divisions</h3>
+          <ul>
+            <li><a href="departments.html?dept=cardiology">Cardiology</a></li>
+            <li><a href="departments.html?dept=orthopedics">Orthopedics</a></li>
+            <li><a href="departments.html?dept=neurology">Neurology</a></li>
+            <li><a href="departments.html?dept=pediatrics">Pediatrics</a></li>
+            <li><a href="departments.html?dept=gynecology">Gynecology</a></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="doctors.html">Our Doctors</a></li>
+            <li><a href="services.html">Health Packages</a></li>
+            <li><a href="gallery.html">Hospital Gallery</a></li>
+            <li><a href="contact.html">Contact & Directions</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h3>Get In Touch</h3>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>12, Clinical Main Road, SSP Complex, Bangalore, Karnataka - 560001</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <a href="mailto:info@ssphospital.com">info@ssphospital.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 SSP Hospital. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="about.html">Privacy Policy</a>
+        <a href="about.html">Terms of Service</a>
+        <a href="contact.html">Sitemap</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating widgets -->
+  <div class="floating-widgets">
+    <a href="tel:+919876543210" class="float-btn float-emergency" aria-label="Call emergency coordinates">
+      <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+    <a href="https://wa.me/919876543210?text=Hi%20SSP%20Hospital,%20I%20would%20like%20to%20inquire%20about%20appointment%20slots." target="_blank" class="float-btn float-whatsapp" aria-label="Chat with hospital desk on WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.73-1.46L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.97C16.488 2.01 14.028.985 11.4.984c-5.447 0-9.873 4.371-9.877 9.799a9.714 9.714 0 0 0 1.492 5.129l-.974 3.56-3.65-.947-.044-.025z"/></svg>
+    </a>
+  </div>
+
+  <!-- Floating Socials (Left Side) -->
+  <div class="floating-socials" id="floatingSocials">
+    <a href="https://x.com" target="_blank" class="float-social-btn float-x" aria-label="Follow us on X (Twitter)">
+      <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a href="https://instagram.com" target="_blank" class="float-social-btn float-instagram" aria-label="Follow us on Instagram">
+      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+    </a>
+    <a href="mailto:info@ssphospital.com" class="float-social-btn float-mail" aria-label="Send us an email">
+      <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+  <!-- URL Parameter specialty activator script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const targetDept = urlParams.get('dept');
+      if (targetDept) {
+        const idMap = {
+          'cardiology': 'tab-cardiology',
+          'orthopedics': 'tab-orthopedics',
+          'neurology': 'tab-neurology',
+          'pediatrics': 'tab-pediatrics',
+          'gynecology': 'tab-gynecology',
+          'general-medicine': 'tab-general-medicine',
+          'icu': 'tab-icu',
+          'diagnostics': 'tab-diagnostics'
+        };
+        const targetBtnId = idMap[targetDept.toLowerCase()];
+        if (targetBtnId) {
+          const targetBtn = document.getElementById(targetBtnId);
+          if (targetBtn) {
+            targetBtn.click();
+            // Scroll to the tabs wrapper on mobile
+            const container = document.querySelector('.depts-tab-container');
+            if (container) {
+              container.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

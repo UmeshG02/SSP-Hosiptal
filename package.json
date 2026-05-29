@@ -1,0 +1,21 @@
+{
+  "name": "ssp-hospital",
+  "version": "1.0.0",
+  "description": "SSP Hospital Multispeciality Web Portal",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "hospital",
+    "healthcare",
+    "vite"
+  ],
+  "author": "SSP Hospital Group",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
